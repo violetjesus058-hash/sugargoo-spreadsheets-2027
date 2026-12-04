@@ -1,100 +1,50 @@
 ---
-title: "Beginner Guide: How Oopbuy Shopping Agents Work | Oopbuy Spreadsheet with QC"
-description: "A plain-English guide to buying through Oopbuy: the four-step flow, QC photos, volumetric weight, customs declaration, what to compare and answers to common questions."
-aside: false
-head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Is Oopbuy safe and legal to use?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Oopbuy is a shopping agent service, a type of business that buys from Chinese sellers and forwards parcels abroad. We cannot vouch for any company, and this site is not affiliated with it. Before paying, check the company details, reviews, the payment methods offered and the written policies. Card and wallet payments usually come with the payment provider's own dispute process, but that depends on the provider and your country.\"}}, {\"@type\": \"Question\", \"name\": \"Why do I pay twice?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The first payment covers the item price and shipping inside China. The second, international shipping, can only be calculated after your items reach the warehouse and are weighed and packed. Splitting it this way lets you choose a shipping line based on the real parcel.\"}}, {\"@type\": \"Question\", \"name\": \"What if I do not like the QC photos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Look at the platform's return and exchange rules before you order. Windows and fees differ and are set by Oopbuy, not by this site. Acting early, while the item is still in the warehouse, is almost always cheaper than sorting it out after international shipping.\"}}, {\"@type\": \"Question\", \"name\": \"Can I combine items from different shops into one parcel?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. That is called parcel consolidation. Items from different sellers arrive at the same warehouse and can go out together, so you pay one base shipping charge instead of several. It also lets you pack lighter by removing extra packaging.\"}}, {\"@type\": \"Question\", \"name\": \"Can I ship electronics, liquids or batteries?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Often not on every line. Many lines restrict batteries, liquids, powders and other sensitive goods, and the rules differ by line and destination. Read the line's restrictions at checkout, and do not assume an item can go because the seller accepted the order.\"}}, {\"@type\": \"Question\", \"name\": \"How long does delivery take?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"There are three stages: the seller to the warehouse, time waiting for your other items and QC, then international transit. Only the last is set by the shipping line, and each line shows its own estimate. Plan for the slowest stage rather than the fastest.\"}}, {\"@type\": \"Question\", \"name\": \"What happens if a parcel is lost or damaged?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lines that include insurance can reimburse a lost or damaged parcel under their terms. Check what is covered, the claim time limit and any exclusions before you choose the line.\"}}, {\"@type\": \"Question\", \"name\": \"Where can I ask for help finding a product or with an after-sales issue?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Join our Discord community. Members can point you to the right category, compare options and talk through QC, exchange or shipping questions. It is not an official support desk, so contact the shopping agent directly for anything tied to a specific order.\"}}, {\"@type\": \"Question\", \"name\": \"Does this site sell anything or take a fee?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This is an independent navigation site. It does not sell products, take payments or handle orders. Links open a third-party directory, and some links may carry attribution parameters, as described in the Privacy Policy.\"}}, {\"@type\": \"Question\", \"name\": \"How many QC photos will I get?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"That depends on the platform and the item. Check its current policy and whether extra photos can be requested.\"}}]}"]]
+title: First Order Guide | Sugargoo Spreadsheets 2027
+description: Understand your first Sugargoo order from source listing to warehouse QC and international shipping, with clear decisions at each stage.
+kicker: THE FIRST ORDER
+readTime: 6 min read
 ---
-<div class="gd gd-term gd-page">
-<header class="gd-hero">
-<p class="gd-kick">BEGINNER GUIDE</p>
-<h1>How Oopbuy works and where QC fits</h1>
-<p>The full agent flow with a focus on the QC stage, plus shipping, customs and common questions.</p>
-<nav class="gd-toc" aria-label="Guide sections"><a href="#how">How it works</a><a href="#cost">Shipping and saving</a><a href="#customs">Customs and declaration</a><a href="#compare">Comparing agents</a><a href="#perks">Sign-up perks</a><a href="#community">Community</a><a href="#angle">After the QC photos arrive</a><a href="#faq">FAQ</a></nav>
-</header>
-<section id="how"><h2>How it works</h2>
-<h3>Why an agent is needed at all</h3>
-<p>Most Chinese marketplaces were built for domestic buyers. Many sellers will not ship abroad, checkout often expects a local account, payment method and phone number, and listings are written in Chinese. A shopping agent sits in the middle: it buys in China on your behalf, receives the goods in a local warehouse, and forwards them overseas. The other practical benefit is inspection. Photos are taken at the warehouse, so you see the real item before it travels.</p>
-<h3>The four steps</h3>
-<ol class="gd-steps"><li><b>Paste the link</b><span>Copy the product link from the Chinese marketplace (for example Taobao, Weidian or 1688) into the agent and pick size and colour. The agent places the order for you.</span></li><li><b>It arrives at the warehouse</b><span>The seller ships inside China to the agent's warehouse. You pay the item price plus China domestic shipping first.</span></li><li><b>Check the QC photos</b><span>The warehouse takes photos of what arrived. Compare them with the listing and decide whether to keep, exchange or return, following that platform's rules.</span></li><li><b>Consolidate and ship abroad</b><span>Once everything has arrived you choose a shipping line, pay international shipping, and the items go out in one parcel.</span></li></ol>
-<h3>Why the QC step matters</h3>
-<p>QC stands for quality check. Listing photos show the best case, and sellers sometimes ship a different colour, size or version. QC photos let you catch that while the item is still in China. Compare the stitching, labels, colour and measurements with the listing, then decide. See the <a href="/qc-guide">QC guide</a> for a detailed method.</p>
-<h3>What you pay, and when</h3>
-<div class="gd-scroll"><table class="gd-table"><thead><tr><th>Stage</th><th>What you pay</th><th>When</th></tr></thead><tbody>
-<tr><th>1. Order</th><td>Item price + shipping inside China</td><td>When you submit the order</td></tr>
-<tr><th>2. Ship abroad</th><td>International shipping for the final parcel, plus any optional services</td><td>After everything has arrived and been weighed</td></tr>
-<tr><th>3. Possibly</th><td>Import taxes or duties in your country</td><td>Depends on the line and your country</td></tr>
-</tbody></table></div>
-</section>
-<section id="cost"><h2>Shipping and saving money</h2>
-<h3>Actual weight and volumetric weight</h3>
-<p>Carriers charge for the larger of two numbers. <b>Actual weight</b> is what the parcel weighs on a scale. <b>Volumetric weight</b> reflects the space it takes up and is usually calculated as length × width × height in centimetres divided by a line-specific number, commonly 5000 though some lines use other divisors. A bulky, light parcel is therefore billed on volume.</p>
-<div class="gd-scroll"><table class="gd-table"><thead><tr><th>Example parcel</th><th>Size</th><th>Scale weight</th><th>Volumetric weight (÷ 5000)</th><th>Billed on</th></tr></thead><tbody>
-<tr><th>Shoebox, boxed</th><td>34 × 22 × 14 cm</td><td>about 1.0 kg</td><td>about 2.1 kg</td><td>Volume</td></tr>
-<tr><th>Puffer coat, uncompressed</th><td>50 × 40 × 25 cm</td><td>about 1.2 kg</td><td>10 kg</td><td>Volume</td></tr>
-<tr><th>Folded tees</th><td>30 × 25 × 8 cm</td><td>about 1.5 kg</td><td>1.2 kg</td><td>Scale</td></tr>
-</tbody></table></div>
-<p class="gd-small">Illustrative figures to show the arithmetic, not a price list. Your line's divisor may differ.</p>
-<h3>Ways to reduce the billable weight</h3>
-<ul>
-<li><b>Remove shoe boxes.</b> Ask for the box to be taken off when you submit the parcel. A box can add a lot of volume and no useful weight.</li>
-<li><b>Use vacuum or compression packing</b> for soft items such as coats, hoodies and sweaters, if the platform offers it. Savings depend on the item and the line.</li>
-<li><b>Consolidate.</b> One larger parcel usually costs less than several small ones, because base charges are paid once.</li>
-<li><b>Skip extras you do not need.</b> Each add-on service has a fee.</li>
-<li><b>Estimate first.</b> Use the platform's own shipping calculator with a realistic weight and size before you order. This site cannot quote your total.</li>
-</ul>
-</section>
-<section id="customs"><h2>Customs and declaration</h2>
-<h3>What a declaration is</h3>
-<p>Every international parcel carries a customs declaration listing what is inside and its value. Customs uses it to decide whether duties or taxes apply. Declare accurately. Under-declaring value or mislabelling goods is a legal risk to you as the importer, can lead to seizure, and may void insurance. If the platform offers an automatic declaration option, it is a convenient way to avoid guessing, but you remain responsible for the information.</p>
-<h3>Choosing a shipping line</h3>
-<div class="gd-scroll"><table class="gd-table"><thead><tr><th>Type of line</th><th>How taxes are handled</th><th>What to look for</th></tr></thead><tbody>
-<tr><th>Tax-inclusive or IOSS line</th><td>Taxes are collected up front, so there is usually nothing to pay at the door. In the EU, IOSS applies to consignments valued up to €150.</td><td>Which destinations and parcel values it covers</td></tr>
-<tr><th>Standard express (for example EMS or DHL)</th><td>Duties and taxes are charged on arrival if your country applies them, sometimes with a handling fee.</td><td>Speed, tracking quality and who pays on delivery</td></tr>
-</tbody></table></div>
-<p>For a first order, a line that includes insurance and states clearly how taxes are handled for your country is the lower-stress choice. Always read the line's restrictions on batteries, liquids and branded goods. Customs in some countries refuse or seize goods that infringe trademarks, and that risk is yours.</p>
-</section>
-<section id="compare"><h2>Comparing agents</h2>
-<p>Kakobuy, Litbuy, Oopbuy and Sugargoo all follow the same basic model described above. They differ in the details, and details change often, so we do not rank them. This table lists what to compare and where to check it, so you can judge for yourself.</p>
-<div class="gd-scroll"><table class="gd-table"><thead><tr><th>What to compare</th><th>Why it matters</th><th>Where to check</th></tr></thead><tbody>
-<tr><th>QC photos</th><td>Number, sharpness and whether extra angles can be requested</td><td>Sample order page or the help centre</td></tr>
-<tr><th>Free storage period</th><td>How long items can wait for others before fees start</td><td>Warehouse policy</td></tr>
-<tr><th>Shipping lines</th><td>Which destinations, speeds, insurance options and tax handling are offered</td><td>Shipping calculator</td></tr>
-<tr><th>Payment methods</th><td>Cards, wallets and the buyer protection that comes with them</td><td>Checkout page</td></tr>
-<tr><th>Returns and exchanges</th><td>Time limit, fees and which items qualify</td><td>Return policy</td></tr>
-<tr><th>Service fees</th><td>Whether any fee applies on top of item price</td><td>Fee page</td></tr>
-<tr><th>Support</th><td>Language, hours and response time</td><td>Help centre and reviews</td></tr>
-</tbody></table></div>
-</section>
-<section id="perks"><h2>Sign-up perks</h2>
-<p>Agents often give new users shipping coupons or similar welcome offers. The amount, conditions and expiry are set by each platform and change without notice, so we do not quote figures here. When you register, look at the following before you rely on an offer:</p>
-<ul>
-<li>What the coupon applies to: shipping only, or also service options</li>
-<li>Minimum parcel weight or spend needed to use it</li>
-<li>The expiry date, and whether it starts when you sign up or when it is issued</li>
-<li>Whether it can be combined with other coupons</li>
-</ul>
-<p>This site does not publish a referral code or promise any specific bonus. Links on this site open a third-party directory, and any perks are between you and the platform.</p>
-</section>
-<section id="angle"><h2>After the QC photos arrive</h2>
-<ol class="gd-plan"><li><b>Open every photo.</b> Do not stop at the first image.</li><li><b>Compare with the listing</b> using the <a href="/qc-checklist">QC checklist</a>.</li><li><b>Measure.</b> Check the size against a garment you own.</li><li><b>Decide quickly.</b> Look up the exchange or return window and act within it.</li><li><b>Only then ship.</b> Once the parcel has left, problems are far harder to fix.</li></ol>
-<p>The <a href="/qc-guide">QC guide</a> explains what to look for in clothes, sneakers, bags and watches.</p>
-</section>
-<section id="community"><h2>Community and support</h2>
-<p>Need help finding a product, or want a second opinion after your order has arrived? Our Discord community is the place to ask. It is a community space, not an official support desk for any shopping agent, so for order-specific issues contact the platform first.</p>
-<p class="gd-cta"><a class="gd-btn" href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Join the Discord community ↗</a></p>
-</section>
-<section id="faq"><h2>Frequently asked questions</h2>
-<details><summary>Is Oopbuy safe and legal to use?</summary><p>Oopbuy is a shopping agent service, a type of business that buys from Chinese sellers and forwards parcels abroad. We cannot vouch for any company, and this site is not affiliated with it. Before paying, check the company details, reviews, the payment methods offered and the written policies. Card and wallet payments usually come with the payment provider's own dispute process, but that depends on the provider and your country.</p></details>
-<details><summary>Why do I pay twice?</summary><p>The first payment covers the item price and shipping inside China. The second, international shipping, can only be calculated after your items reach the warehouse and are weighed and packed. Splitting it this way lets you choose a shipping line based on the real parcel.</p></details>
-<details><summary>What if I do not like the QC photos?</summary><p>Look at the platform's return and exchange rules before you order. Windows and fees differ and are set by Oopbuy, not by this site. Acting early, while the item is still in the warehouse, is almost always cheaper than sorting it out after international shipping.</p></details>
-<details><summary>Can I combine items from different shops into one parcel?</summary><p>Yes. That is called parcel consolidation. Items from different sellers arrive at the same warehouse and can go out together, so you pay one base shipping charge instead of several. It also lets you pack lighter by removing extra packaging.</p></details>
-<details><summary>Can I ship electronics, liquids or batteries?</summary><p>Often not on every line. Many lines restrict batteries, liquids, powders and other sensitive goods, and the rules differ by line and destination. Read the line's restrictions at checkout, and do not assume an item can go because the seller accepted the order.</p></details>
-<details><summary>How long does delivery take?</summary><p>There are three stages: the seller to the warehouse, time waiting for your other items and QC, then international transit. Only the last is set by the shipping line, and each line shows its own estimate. Plan for the slowest stage rather than the fastest.</p></details>
-<details><summary>What happens if a parcel is lost or damaged?</summary><p>Lines that include insurance can reimburse a lost or damaged parcel under their terms. Check what is covered, the claim time limit and any exclusions before you choose the line.</p></details>
-<details><summary>Where can I ask for help finding a product or with an after-sales issue?</summary><p>Join our Discord community. Members can point you to the right category, compare options and talk through QC, exchange or shipping questions. It is not an official support desk, so contact the shopping agent directly for anything tied to a specific order.</p></details>
-<details><summary>Does this site sell anything or take a fee?</summary><p>No. This is an independent navigation site. It does not sell products, take payments or handle orders. Links open a third-party directory, and some links may carry attribution parameters, as described in the Privacy Policy.</p></details>
-<details><summary>How many QC photos will I get?</summary><p>That depends on the platform and the item. Check its current policy and whether extra photos can be requested.</p></details>
-</section>
-<section class="gd-disc"><p><b>Independent navigation site.</b> Oopbuy Spreadsheet with QC does not sell products and does not process payments, orders, warehouse inspection, shipping, refunds or after-sales support. It is not affiliated with Oopbuy or any other agent. Information is general and may be out of date, so confirm details with the platform before ordering.</p>
-<p class="gd-links"><a href="/">Home</a><a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord</a><a href="/privacy-policy">Privacy Policy</a></p></section>
-</div>
+
+# Your first order, one decision at a time
+
+A shopping-agent order is not the same as buying from a store that delivers directly to your address. You choose an item from a seller, the agent helps purchase it, and the seller sends it to a warehouse in China. Only after you review the warehouse details do you arrange international shipping. Understanding these separate stages is more useful than rushing to find the cheapest product link.
+
+Sugargoo Spreadsheets 2027 is an independent guide to that process. The catalog routes on this site open a third-party directory with Sugargoo selected for its buying links. We do not place orders, hold stock, take payment or operate the warehouse. The platform selection does not change the underlying catalog inventory, and a listing appearing in the directory is not a guarantee that your agent will purchase or ship it.
+
+## Before choosing a product
+
+Decide what the order is meant to do. A small first order can help you understand the process without committing a large budget, but shipping a small parcel is not automatically the lowest cost per item. Start with a clear need and a spending ceiling that includes the journey beyond the seller. Our [budget guide](/budget-guide) explains how to reserve money for domestic costs, international transport, taxes and a contingency.
+
+Measure an item that already fits you. For a top, compare chest width, shoulder width, length and sleeve measurements. For pants, compare waist, rise and inseam. For shoes, check the seller's length information and measurement method. Letter sizes and regional shoe numbers vary between makers. Product pictures cannot establish the fit by themselves.
+
+Use a focused catalog route rather than collecting unrelated links. An <a href="https://productsite-8wf.pages.dev/?view=styles&platform=sugargoo&category=tees&price=under-20&utm_source=sugargoo_spreadsheets_2027&utm_medium=referral&utm_campaign=article" target="_blank" rel="nofollow sponsored noopener noreferrer">under-$20 tee collection</a> is an item-price filter, not an all-in budget. Check the exact listing after opening it: the selected variant, quantity, seller conditions and current price may differ from the directory preview.
+
+## The source link and first payment
+
+Follow the destination's buying flow to the agent and check that the intended source listing is recognized. Confirm the size, color, variant and quantity again. A changed product link or replacement target can lead to a different item than the picture that originally caught your attention. If the source and the agent preview disagree, resolve that before paying.
+
+Read the agent's purchase restrictions and the seller's return conditions. Some items cannot be purchased or transported on your intended route. A brand label, warehouse photo or community recommendation does not establish legality, authenticity or authorization. Ask the agent about a restriction rather than trying to disguise the item.
+
+The first payment generally pays for the item and delivery from the seller to the warehouse. There may also be service charges or optional services. International shipping is usually a later payment. Save the listing details and order confirmation privately so you can refer to the chosen variant if something arrives incorrectly.
+
+## What happens in the warehouse
+
+Seller dispatch and domestic delivery happen before your order can be inspected. Track the actual order status instead of assuming that payment confirmation means the goods are ready to ship. Once an item is stored, inspect the available photos for your own order. Compare the visible color, labels, shape, size information and condition with what you selected.
+
+Catalog photos and corresponding QC references, where available, are useful comparison material. They are not a certificate for the item that will arrive in your order. If a measurement is important but missing, check the current options and fees for additional warehouse photos or measurements. QC is limited to the service scope; it cannot prove every hidden material or performance claim.
+
+If the wrong item or a defect appears, contact the agent promptly and preserve the evidence. Keep tags and packaging intact, and check the seller's applicable return deadline and cost responsibility. Do not approve international dispatch while a return request is unresolved. Sugargoo's <a href="https://blog.sugargoo.com/sugargoo-returns-refunds-guide/" target="_blank" rel="noopener noreferrer">returns and refunds guide</a> explains why the domestic decision point matters, but the current terms for your exact order take priority.
+
+## Build the parcel, not just the cart
+
+After checking the items, choose which ones belong in the same shipment. Combining orders can share parcel costs, but it can also change the dimensions, route eligibility or chargeable weight. Protective packaging, shoe boxes, padding and optional compression all have tradeoffs. Do not remove necessary protection solely to make the early estimate look smaller.
+
+Use the current shipping estimator for the destination, item types, weight and dimensions. Open route details and check restrictions, surcharges, insurance limits and billing method. Some routes use actual weight; others account for volumetric weight, which represents the space a parcel occupies. The [shipping plan](/shipping-plan) explains how to compare these inputs without treating a hypothetical divisor or old price as a universal rule.
+
+Declare the contents and value accurately under the destination's rules and route requirements. A route name containing “tax free” is not personal tax advice or permission to underdeclare. If a shipment has a meaningful deadline, allow for seller processing, domestic delivery, your QC decisions and international transit, not just the carrier's advertised estimate.
+
+## Keep the next decision simple
+
+Use the [order checklist](/order-checklist) before paying and again before dispatch. You do not need to buy something for every quarter in the [seasonal plan](/seasonal-plan); it is a framework for making fewer, clearer decisions. Wait when the product details, budget or shipping restrictions are uncertain.
+
+For product-finding help or an after-sales discussion, join the <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a>. Community advice cannot change your order or authorize a refund. Use the agent's account support for official action, and do not publish your address, payment details or order identifiers.

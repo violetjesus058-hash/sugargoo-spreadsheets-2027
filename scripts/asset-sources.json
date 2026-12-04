@@ -1,0 +1,64 @@
+[
+  {
+    "file": "/images/catalog-hoodie.webp",
+    "id": "kb-7576586117-style-1-356a192b",
+    "name": "Layering Hoodie",
+    "source": "https://si.geilicdn.com/open1848188377-1848188377-2d47000001913c973d8f0a22d234_800_800.jpg",
+    "sourceProductId": "7576586117",
+    "linkTargetId": "7873982673",
+    "role": "Catalog illustration for category navigation, not warehouse QC or a claim about a current purchase listing",
+    "checkedAt": "2026-12-04",
+    "size": [
+      800,
+      800
+    ]
+  },
+  {
+    "file": "/images/catalog-pants.webp",
+    "id": "kb-7601661003-style-1-356a192b",
+    "name": "Essential Curved-Leg Pants",
+    "source": "https://si.geilicdn.com/open1624782517-1624782517-2fde00000199bdc58b310aa0229a_2500_2500.jpg",
+    "sourceProductId": "7601661003",
+    "linkTargetId": "7874650867",
+    "role": "Catalog illustration for category navigation, not warehouse QC or a claim about a current purchase listing",
+    "checkedAt": "2026-12-04",
+    "size": [
+      800,
+      800
+    ]
+  },
+  {
+    "file": "/images/catalog-cap.webp",
+    "id": "kb-7781884640-style-01-ddfe1633",
+    "name": "Essential Cap",
+    "source": "https://si.geilicdn.com/pcitem901901383085-0fcc000001939efcbeaf0a210349_561_560.jpg",
+    "sourceProductId": "7781884640",
+    "linkTargetId": "7877765405",
+    "role": "Catalog illustration for category navigation, not warehouse QC or a claim about a current purchase listing",
+    "checkedAt": "2026-12-04",
+    "size": [
+      561,
+      560
+    ]
+  },
+  {
+    "file": "/images/catalog-tee.webp",
+    "id": "kb-7543327113-style-1-356a192b",
+    "name": "Essential Short-Sleeve Shirt",
+    "source": "https://si.geilicdn.com/open1624782517-1624782517-7e39000001958a74d30a0aa08290_800_800.jpg",
+    "sourceProductId": "7543327113",
+    "linkTargetId": "7884523008",
+    "role": "Catalog illustration for category navigation, not warehouse QC or a claim about a current purchase listing",
+    "checkedAt": "2026-12-04",
+    "size": [
+      800,
+      800
+    ]
+  },
+  {
+    "file": "/images/roadmap-mark.png",
+    "source": "Original generated calendar roadmap symbol, 2026-12-04",
+    "generationPath": "/manus-storage/public/async-images/pl6qeoPbX8Ou3TAVu9vmcW/image-1.webp",
+    "role": "Site identity and favicon source"
+  }
+]

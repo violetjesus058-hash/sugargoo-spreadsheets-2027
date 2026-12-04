@@ -33,6 +33,8 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Build site
         run: pnpm run build
+      - name: Check static pages and interactions
+        run: pnpm run check
       - name: Verify deployment artifacts
         shell: bash
         run: |

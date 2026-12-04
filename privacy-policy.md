@@ -1,48 +1,37 @@
 ---
-title: "Privacy Policy | Oopbuy Spreadsheet with QC"
-description: "Privacy Policy for Oopbuy Spreadsheet with QC, an independent navigation site."
-aside: false
+title: Privacy Policy | Sugargoo Spreadsheets 2027
+description: Read how this independent Sugargoo planning site handles browser-only tools, referral links, hosting logs and external community destinations.
+kicker: PRIVACY POLICY
 ---
-# Privacy Policy
 
-**Last updated: November 30, 2026**
+# Privacy policy
 
-This Privacy Policy describes how **Oopbuy Spreadsheet with QC** ("we," "us," or "this site") at [oopbuyspreadsheet-withqc.com](https://oopbuyspreadsheet-withqc.com/) handles information. This site provides independent navigation links, category and brand shortcuts and general shopping guidance that lead to an external product directory.
+This policy describes Sugargoo Spreadsheets 2027, an independent static planning and product-navigation site. It does not describe Sugargoo, the linked catalog, sellers, carriers or Discord. Those services have their own privacy policies and terms. Last updated: December 4, 2026.
 
-## 1. Independent navigation site
+## Browser-only planning tools
 
-This website is not a seller and does not operate any shopping agent or shipping platform. We do not sell physical products, process orders or payments, inspect or store goods, arrange logistics, issue refunds or provide after-sales support. Names of brands, platforms and products are used only as navigation labels and belong to their respective owners. They do not imply authorization, authenticity, quality assurance or endorsement.
+The season planner, budget runway and readiness checklist run in the browser. Your selections, manual amounts and checkbox states are held in the component's memory. The site does not submit these values to a backend, save them in local storage or create an account. Reset returns the tool to its initial state; reloading normally clears your edits.
 
-This Policy covers this website only. External websites and apps have their own privacy policies. This includes our community Discord server, which is run on Discord's platform: anything you post there is visible to other members and is governed by Discord's terms and privacy policy. Never post passwords, payment details or your full address in any public channel.
+Do not enter personal information into these tools. The budget fields are for planning numbers, not payment details. The checklist does not obtain your order status, inspect warehouse photos or connect to an agent account.
 
-## 2. Information we may collect
+## External links and attribution
 
-You can use this site without an account. If you contact us by email, we receive the information you choose to send.
+Catalog links open a third-party website in a new tab. Their URLs carry product filters and `utm_source=sugargoo_spreadsheets_2027`, `utm_medium=referral` and a campaign identifying the section used. These parameters identify the referring site and section; this site's link builder does not append your identity, budget-tool amounts, address or payment information.
 
-Our hosting and security providers may automatically receive technical information such as IP address, browser and device type, referring URL, requested pages, timestamps and error logs. When you click an outbound link, the destination may receive the referring URL and any `utm_*` parameters present in the link, together with normal browser request data.
+The destination may process your visit under its own policy, including technical logs, cookies or analytics. Product links use nofollow, sponsored, noopener and noreferrer attributes, but those attributes do not prevent the destination from receiving the URL you open or applying its own data practices. Links may provide a referral benefit to this site. No signup discount or reward is guaranteed.
 
-At the time of this update, this site does not load advertising pixels or analytics tags. If that changes, this Policy will be updated.
+## Hosting and site assets
 
-## 3. How we use information
+The site source contains no custom advertising pixel, account system or form that collects contact details. Fonts, catalog examples and the site icon are self-hosted. The hosting provider may process IP addresses, request information, security logs or platform-level analytics under its own configuration and policies. These infrastructure practices are separate from the browser-only planning tools.
 
-We use technical information to operate and secure the site, diagnose errors, prevent abuse and improve content and accessibility.
+## Community and third-party services
 
-## 4. Sharing and external destinations
+The Discord link leads to an external community. Messages posted there are governed by Discord and that community's settings. Do not post your address, full name, payment details, private account screenshots or order identifiers publicly. Use Sugargoo's account support for official order changes and refund requests.
 
-We may share limited technical information with providers that host, secure or maintain the site. We do not sell personal information. When you open an external destination, it independently controls its own data collection, cookies, accounts, payments, shipping and support. Review its privacy policy before submitting data or making a purchase.
+Source articles and product sites are operated separately. We do not control their content, cookies, retention practices or security. Read their policies before creating an account, paying or sharing information.
 
-## 5. Retention and security
+## Questions and changes
 
-We keep information only as long as needed for operation, security or legal purposes. The site uses HTTPS and a restrictive security-header configuration. No internet system is completely secure.
+For general site feedback, you may use the linked community without sharing sensitive data. It cannot make account-specific privacy decisions for an agent, seller or hosting provider. Direct requests about data held by an external service to that service's official channel.
 
-## 6. Your choices
-
-Depending on applicable law you may request access to, correction of or deletion of information we hold about you. You can also manage cookies and local data through your browser settings. For privacy requests email **privacy@oopbuyspreadsheet-withqc.com** with the subject "Privacy Request".
-
-## 7. Children's privacy
-
-This site is intended for adults and does not knowingly collect personal information from children.
-
-## 8. Updates and contact
-
-We may update this Policy when the site or legal requirements change. The current version and date are posted on this page. Questions about an external order, payment, shipping or refund belong with the relevant third-party destination.
+This policy may change when site behavior changes. The update date above reflects this version. Our [About page](/about) explains the site's role and limits; the [first-order guide](/guide) explains the shopping-agent process.

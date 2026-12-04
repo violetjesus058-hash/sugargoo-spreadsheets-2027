@@ -1,0 +1,36 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Sugargoo Spreadsheets 2027"
+    },
+    {
+      "path": "/seasonal-plan",
+      "title": "Seasonal shopping plan"
+    },
+    {
+      "path": "/budget-guide",
+      "title": "Budget and cost reserves"
+    },
+    {
+      "path": "/order-checklist",
+      "title": "Order checklist"
+    },
+    {
+      "path": "/shipping-plan",
+      "title": "Shipping preparation"
+    },
+    {
+      "path": "/guide",
+      "title": "First order guide"
+    },
+    {
+      "path": "/about",
+      "title": "About"
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy policy"
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 {
-  "name": "oopbuyspreadsheet-withqc",
+  "name": "sugargoo-spreadsheets-2027",
   "version": "1.0.0",
-  "description": "Oopbuy spreadsheet with a QC photo guide for 2027: what to check on clothing, sneakers, bags and watches, a printable checklist and category shortcuts to start shopping.",
+  "description": "Independent Sugargoo 2027 shopping plans, budget buffers, order checks and shipping preparation.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",
     "build": "vitepress build",
-    "preview": "vitepress preview"
+    "preview": "vitepress preview",
+    "check": "python3 scripts/check_site.py && node scripts/check_interactions.mjs"
   },
   "devDependencies": {
     "sharp": "^0.35.3",
